@@ -45,6 +45,14 @@
         "repo": "milenkotomic/homelab-triage"
       },
       "description": "Read-only incident triage for a self-hosted stack through the Grafana MCP: wide pass first, at most five suspects, one hypothesis at a time, 20-query budget."
+    },
+    {
+      "name": "mach-service-callers",
+      "source": {
+        "source": "github",
+        "repo": "milenkotomic/mach-service-callers"
+      },
+      "description": "Find which services and API gateways make synchronous calls to a given target service. Private repo."
     }
   ]
 }

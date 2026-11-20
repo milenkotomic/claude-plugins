@@ -10,6 +10,7 @@ repo; this repo is only the catalog.
 | [retro](https://github.com/milenkotomic/retro) | Session retrospectives: find what in the agent's environment slowed a session down, and propose evidence-backed fixes. |
 | [ticket-board](https://github.com/milenkotomic/ticket-board) | Slice a spec into tickets, review them on an HTML board, and sync them to GitHub issues and a GitHub Project. |
 | [homelab-triage](https://github.com/milenkotomic/homelab-triage) | Read-only incident triage for a self-hosted stack through the Grafana MCP, with a wide pass first and a 20-query budget. |
+| [mach-service-callers](https://github.com/milenkotomic/mach-service-callers) | Find which services and API gateways make synchronous calls to a target service. Private repo, needs access. |
 
 ## Install
 
@@ -20,6 +21,7 @@ claude plugin install handoff@milenkotomic
 claude plugin install retro@milenkotomic
 claude plugin install ticket-board@milenkotomic
 claude plugin install homelab-triage@milenkotomic
+claude plugin install mach-service-callers@milenkotomic
 ```
 
 Inside Claude Code: `/plugin marketplace add milenkotomic/claude-plugins`,
