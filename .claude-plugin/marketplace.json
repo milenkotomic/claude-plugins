@@ -45,6 +45,22 @@
         "repo": "milenkotomic/homelab-triage"
       },
       "description": "Read-only incident triage for a self-hosted stack through the Grafana MCP: wide pass first, at most five suspects, one hypothesis at a time, 20-query budget."
+    },
+    {
+      "name": "root-cause",
+      "source": {
+        "source": "github",
+        "repo": "milenkotomic/root-cause"
+      },
+      "description": "Debug code under development: reproduce, locate where it breaks, one falsifiable hypothesis at a time, then fix the cause with a failing test first."
+    },
+    {
+      "name": "design-doc",
+      "source": {
+        "source": "github",
+        "repo": "milenkotomic/design-doc"
+      },
+      "description": "Think an idea through and end with a reviewable document (ADR, RFC, design doc or talk storyline), with every claim labelled decided, assumed or open."
     }
   ]
 }
