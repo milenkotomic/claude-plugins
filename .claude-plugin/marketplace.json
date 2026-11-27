@@ -61,6 +61,22 @@
         "repo": "milenkotomic/design-doc"
       },
       "description": "Think an idea through and end with a reviewable document (ADR, RFC, design doc or talk storyline), with every claim labelled decided, assumed or open."
+    },
+    {
+      "name": "prototype",
+      "source": {
+        "source": "github",
+        "repo": "milenkotomic/prototype"
+      },
+      "description": "Build a throwaway prototype that answers one design question: a self-contained HTML logic demo or three UI variants on the real route. Keeps the answer, drops the code."
+    },
+    {
+      "name": "architecture-review",
+      "source": {
+        "source": "github",
+        "repo": "milenkotomic/architecture-review"
+      },
+      "description": "Read-only scan for structural friction in a codebase: at most five checked refactor candidates in an offline HTML report with before and after pictures."
     }
   ]
 }

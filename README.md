@@ -12,6 +12,8 @@ repo; this repo is only the catalog.
 | [homelab-triage](https://github.com/milenkotomic/homelab-triage) | Read-only incident triage for a self-hosted stack through the Grafana MCP, with a wide pass first and a 20-query budget. |
 | [root-cause](https://github.com/milenkotomic/root-cause) | Debug code under development: reproduce, locate, test one hypothesis at a time, then fix the cause with a failing test first. |
 | [design-doc](https://github.com/milenkotomic/design-doc) | Think an idea through and end with a reviewable document: an ADR, an RFC, a design doc or a talk storyline. |
+| [prototype](https://github.com/milenkotomic/prototype) | Build a throwaway prototype that answers one design question: an HTML logic demo or three UI variants, then keep the answer and drop the code. |
+| [architecture-review](https://github.com/milenkotomic/architecture-review) | Read-only scan for structural friction: at most five checked refactor candidates in an offline HTML report. |
 
 ## Install
 
@@ -24,6 +26,8 @@ claude plugin install ticket-board@milenkotomic
 claude plugin install homelab-triage@milenkotomic
 claude plugin install root-cause@milenkotomic
 claude plugin install design-doc@milenkotomic
+claude plugin install prototype@milenkotomic
+claude plugin install architecture-review@milenkotomic
 ```
 
 Inside Claude Code: `/plugin marketplace add milenkotomic/claude-plugins`,
