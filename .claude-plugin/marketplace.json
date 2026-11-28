@@ -77,6 +77,14 @@
         "repo": "milenkotomic/architecture-review"
       },
       "description": "Read-only scan for structural friction in a codebase: at most five checked refactor candidates in an offline HTML report with before and after pictures."
+    },
+    {
+      "name": "system-map",
+      "source": {
+        "source": "github",
+        "repo": "milenkotomic/system-map"
+      },
+      "description": "Draw one question about a system as a checked diagram on an offline HTML page: architecture, sequence, lifecycle, data model or timeline, with every box citing the code at a pinned commit."
     }
   ]
 }
