@@ -85,6 +85,22 @@
         "repo": "milenkotomic/system-map"
       },
       "description": "Draw one question about a system as a checked diagram on an offline HTML page: architecture, sequence, lifecycle, data model, timeline, decision flow, current-state landscape, quadrant or steps, with every box citing the code at a pinned commit."
+    },
+    {
+      "name": "guardrails",
+      "source": {
+        "source": "github",
+        "repo": "milenkotomic/guardrails"
+      },
+      "description": "Guards for a repository described by one profile file (.claude/delivery.json): refuse pushes to protected branches, check edited files, and keep a turn from ending while a changed area has no passing test run."
+    },
+    {
+      "name": "ship-task",
+      "source": {
+        "source": "github",
+        "repo": "milenkotomic/ship-task"
+      },
+      "description": "Take one task from a plan to a merged and checked change, one phase at a time: plan on a branch, implement with tests first up to one pull request, and finish after the merge by checking it is merged, published and deployed."
     }
   ]
 }

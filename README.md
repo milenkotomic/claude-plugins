@@ -15,6 +15,8 @@ repo; this repo is only the catalog.
 | [prototype](https://github.com/milenkotomic/prototype) | Build a throwaway prototype that answers one design question: an HTML logic demo or three UI variants, then keep the answer and drop the code. |
 | [architecture-review](https://github.com/milenkotomic/architecture-review) | Read-only scan for structural friction: at most five checked refactor candidates in an offline HTML report. |
 | [system-map](https://github.com/milenkotomic/system-map) | Draw one question about a system as a checked diagram: architecture, sequence, lifecycle, data model, timeline, decision flow, current-state landscape, quadrant or steps, with every box citing the code at a pinned commit. |
+| [guardrails](https://github.com/milenkotomic/guardrails) | Guards for a repository described by one profile file: refuse pushes to protected branches, check edited files, and keep a turn from ending while a changed area has no passing test run. |
+| [ship-task](https://github.com/milenkotomic/ship-task) | Take one task from a plan to a merged and checked change, one phase at a time: plan, implement up to one pull request, and finish after the merge. |
 
 ## Install
 
@@ -30,6 +32,8 @@ claude plugin install design-doc@milenkotomic
 claude plugin install prototype@milenkotomic
 claude plugin install architecture-review@milenkotomic
 claude plugin install system-map@milenkotomic
+claude plugin install guardrails@milenkotomic
+claude plugin install ship-task@milenkotomic
 ```
 
 Inside Claude Code: `/plugin marketplace add milenkotomic/claude-plugins`,
