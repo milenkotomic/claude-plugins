@@ -45,7 +45,19 @@ then `/plugin install <name>@milenkotomic`. Start a new session afterwards.
 
 ```sh
 claude plugin marketplace update milenkotomic
-claude plugin update <name>@milenkotomic
+claude plugin update review-map@milenkotomic
+claude plugin update handoff@milenkotomic
+claude plugin update retro@milenkotomic
+claude plugin update ticket-board@milenkotomic
+claude plugin update homelab-triage@milenkotomic
+claude plugin update root-cause@milenkotomic
+claude plugin update design-doc@milenkotomic
+claude plugin update prototype@milenkotomic
+claude plugin update architecture-review@milenkotomic
+claude plugin update system-map@milenkotomic
+claude plugin update guardrails@milenkotomic
+claude plugin update ship-task@milenkotomic
+claude plugin update postmortem@milenkotomic
 ```
 
 Plugins install from each repo's default branch, but `plugin update`
