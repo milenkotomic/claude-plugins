@@ -17,6 +17,7 @@ repo; this repo is only the catalog.
 | [system-map](https://github.com/milenkotomic/system-map) | Draw one question about a system as a checked diagram: architecture, sequence, lifecycle, data model, timeline, decision flow, current-state landscape, quadrant or steps, with every box citing the code at a pinned commit. |
 | [guardrails](https://github.com/milenkotomic/guardrails) | Guards for a repository described by one profile file: refuse pushes to protected branches, check edited files, and keep a turn from ending while a changed area has no passing test run. |
 | [ship-task](https://github.com/milenkotomic/ship-task) | Take one task from a plan to a merged and checked change, one phase at a time: plan, implement up to one pull request, and finish after the merge. |
+| [postmortem](https://github.com/milenkotomic/postmortem) | Turn a finished incident into a blameless postmortem from the evidence at hand: timeline, cause and at most five checkable actions, as an offline HTML page. |
 
 ## Install
 
@@ -34,6 +35,7 @@ claude plugin install architecture-review@milenkotomic
 claude plugin install system-map@milenkotomic
 claude plugin install guardrails@milenkotomic
 claude plugin install ship-task@milenkotomic
+claude plugin install postmortem@milenkotomic
 ```
 
 Inside Claude Code: `/plugin marketplace add milenkotomic/claude-plugins`,

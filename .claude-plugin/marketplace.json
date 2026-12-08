@@ -101,6 +101,14 @@
         "repo": "milenkotomic/ship-task"
       },
       "description": "Take one task from a plan to a merged and checked change, one phase at a time: plan on a branch, implement with tests first up to one pull request, and finish after the merge by checking it is merged, published and deployed."
+    },
+    {
+      "name": "postmortem",
+      "source": {
+        "source": "github",
+        "repo": "milenkotomic/postmortem"
+      },
+      "description": "Turn a finished incident into a blameless postmortem from the evidence at hand: timeline, trigger, cause, detection and at most five checkable actions, every claim labelled observed, inferred or unknown, as an offline HTML page."
     }
   ]
 }
